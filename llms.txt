@@ -1,0 +1,23 @@
+# Number Picker
+
+> Free online random number picker and number wheel for games, raffles, classrooms and everyday decisions, with browser-based dice, coin flip and guessing games. No sign-up required.
+
+Founded by Meeral. Random results are generated in the visitor's browser with JavaScript.
+
+## Tools
+- [Random Number Picker](https://numberpicker.github.io/): Pick a random number from a custom range, with an optional no-repeat mode and history.
+- [Number Picker Wheel](https://numberpicker.github.io/wheel): Set a range and spin a wheel to draw a random number.
+
+## Games
+- [Online Dice Roller](https://numberpicker.github.io/dice-roller): Roll one to six D4, D6, D8, D10, D12 or D20 dice with totals.
+- [Coin Flip](https://numberpicker.github.io/coin-flip): Heads or tails with a running tally and streak count.
+- [Guess the Number](https://numberpicker.github.io/guess-the-number): Find a secret number from 1 to 100 in seven tries.
+
+## About and policies
+- [About](https://numberpicker.github.io/about): The mission and founder.
+- [Contact](https://numberpicker.github.io/contact): Questions and feature suggestions.
+
+## Optional
+- [Privacy Policy](https://numberpicker.github.io/privacy)
+- [Terms of Use](https://numberpicker.github.io/terms)
+- [Cookies Policy](https://numberpicker.github.io/cookies)
