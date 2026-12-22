@@ -6,7 +6,7 @@
   <footer class="site-footer" id="site-footer-inner">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <a class="logo" href="#main-content" aria-label="Random Number Picker home">
+        <a class="logo" href="/" aria-label="Random Number Picker home">
           <svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true">
             <rect x="2" y="2" width="36" height="36" rx="10" fill="#12141A"/>
             <text x="20" y="27" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="18" fill="#ffffff">#7</text>
@@ -31,6 +31,9 @@
         <a href="/#number-wheel">Number picker wheel</a>
         <a href="/#features">Features</a>
         <a href="/#how-it-works">How it works</a>
+        <a href="/dice-roller">Online Dice Roller</a>
+        <a href="/coin-flip">Coin Flip</a>
+        <a href="/guess-the-number">Guess the Number Game</a>
       </nav>
 
       <nav class="footer-col" aria-label="Use case links">

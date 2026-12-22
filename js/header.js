@@ -3,7 +3,7 @@
   const headerHTML = `
   <header class="site-header" id="site-header-inner">
     <div class="container header-inner">
-      <a class="logo" href="#main-content" aria-label="Random Number Picker home">
+      <a class="logo" href="/" aria-label="Random Number Picker home">
         <svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true">
           <rect x="2" y="2" width="36" height="36" rx="10" fill="#12141A"/>
           <text x="20" y="27" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="18" fill="#ffffff">#7</text>
@@ -16,6 +16,7 @@
         <a href="/#how-it-works">How it works</a>
         <a href="/#features">Features</a>
         <a href="/#number-wheel">Wheel</a>
+        <a href="/dice-roller">Games</a>
         <a href="/#use-cases">Use cases</a>
         <a href="/#faq">FAQ</a>
       </nav>
@@ -79,7 +80,7 @@
       display:none;background:none;border:1.5px solid #e7e9f0;border-radius:8px;
       padding:8px;margin-left:auto;cursor:pointer;
     }
-    @media (max-width:860px){
+    @media (max-width:1040px){
       .main-nav{
         display:none;position:absolute;top:100%;left:0;right:0;
         background:#fff;border-bottom:1.5px solid #e7e9f0;

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2HPBSQEKFC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-2HPBSQEKFC');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Dice Roller: Roll D4, D6, D8, D10, D12 & D20</title>
+<meta name="description" content="Free online dice roller. Roll 1 to 6 virtual dice (D4 to D20) with instant totals and history. Fair, mobile-friendly and no sign-up.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://numberpicker.github.io/dice-roller">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Online Dice Roller: Roll D4, D6, D8, D10, D12 & D20">
+<meta property="og:description" content="Free online dice roller. Roll 1 to 6 virtual dice (D4 to D20) with instant totals and history. Fair, mobile-friendly and no sign-up.">
+<meta property="og:url" content="https://numberpicker.github.io/dice-roller">
+<meta property="og:image" content="https://numberpicker.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<style>.stage{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;min-height:130px;font:700 2.6rem var(--font-mono);color:var(--blue)}.die{display:grid;place-items:center;width:72px;height:72px;border:2px solid var(--line);border-radius:14px;background:var(--paper);font-size:1.8rem}.coin{width:120px;height:120px;border-radius:50%;font-size:3rem}.msg{text-align:center;min-height:1.6em;margin:10px 0}select{font:inherit;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:var(--paper);width:100%}.plain{background:none;border-width:0 0 1.5px;cursor:pointer}.pick-btn:disabled{opacity:.45}.why-visual img{width:100%;height:auto}[id]{scroll-margin-top:72px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Online Dice Roller", "url": "https://numberpicker.github.io/dice-roller", "description": "Free online dice roller. Roll 1 to 6 virtual dice (D4 to D20) with instant totals and history. Fair, mobile-friendly and no sign-up.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://numberpicker.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Online Dice Roller", "item": "https://numberpicker.github.io/dice-roller"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this dice roller fair?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Each face is equally likely, and no roll depends on an earlier one."}}, {"@type": "Question", "name": "Can I roll a D20?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Choose D20 in the sides menu."}}, {"@type": "Question", "name": "Does it work on phones?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It runs in any modern mobile browser with nothing to install."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div id="site-header"></div>
+<main id="main-content">
+<section class="section hero" id="picker"><div class="container hero-grid">
+<div><h1>Online Dice Roller</h1><p class="hero-lede">Roll up to six dice with 4 to 20 sides and get the total instantly. Handy when the real dice have vanished under the sofa.</p></div>
+<div class="picker-card"><div class="picker-body"><div class="range-inputs"><label>Dice<select id="count"></select></label><label>Sides<select id="sides"></select></label></div><div class="stage" id="out" aria-live="polite">?</div><p class="msg" id="msg">Ready to roll</p><button class="pick-btn" id="go">Roll dice</button><p class="msg" id="log"></p><noscript>Turn on JavaScript to play.</noscript></div></div>
+</div></section>
+<section class="section " aria-labelledby="insight-heading"><div class="container"><h2 id="insight-heading">Why 7 comes up so often with two dice</h2><div class="why-grid"><div><p>Two six-sided dice can land in 36 equally likely ways. Six of them add up to 7, so it appears about 1 time in 6.</p><p>A total of 2 or 12 has only one combination each, a 1 in 36 chance.</p></div><div class="why-visual"><img src="/img/dice-odds.svg" width="560" height="360" loading="lazy" alt="Bar chart of the ways to roll each total from 2 to 12 with two six-sided dice; 7 is the most common with 6 ways"></div></div></div></section>
+<section class="section features" aria-labelledby="how-heading"><div class="container"><h2 id="how-heading">How to play</h2><div class="steps-grid"><div class="step-card"><h3>Choose your dice</h3><p>Pick how many dice and how many sides each one has.</p></div><div class="step-card"><h3>Roll</h3><p>Press the button. Every face has the same chance.</p></div><div class="step-card"><h3>Read the total</h3><p>See each die, the sum and your recent totals.</p></div></div></div></section>
+<section class="section " aria-labelledby="features-heading"><div class="container"><h2 id="features-heading">What you get</h2><div class="features-grid"><div class="feature-card"><h3>Six dice types</h3><p>D4, D6, D8, D10, D12 and D20 for board games and tabletop RPGs.</p></div><div class="feature-card"><h3>Automatic totals</h3><p>No adding in your head, even with six dice.</p></div><div class="feature-card"><h3>Fair rolls</h3><p>Uses your browser’s cryptographic random generator.</p></div></div></div></section>
+<section class="section features" aria-labelledby="use-cases-heading"><div class="container"><h2 id="use-cases-heading">When to use it</h2><div class="usecase-grid"><div class="usecase-card"><h3>Board games</h3><p>Stand in for missing dice.</p></div><div class="usecase-card"><h3>Tabletop RPGs</h3><p>Roll a D20 check or a handful of damage dice.</p></div><div class="usecase-card"><h3>Maths lessons</h3><p>Collect totals and compare them with the chart above.</p></div></div></div></section>
+<section class="section " aria-labelledby="faq-heading"><div class="container"><h2 id="faq-heading">Frequently asked questions</h2><div class="faq-list"><details class="faq-item"><summary>Is this dice roller fair?</summary><p>Yes. Each face is equally likely, and no roll depends on an earlier one.</p></details><details class="faq-item"><summary>Can I roll a D20?</summary><p>Yes. Choose D20 in the sides menu.</p></details><details class="faq-item"><summary>Does it work on phones?</summary><p>Yes. It runs in any modern mobile browser with nothing to install.</p></details></div></div></section>
+<section class="section final-cta"><div class="container cta-inner"><h2>Try another game</h2><a class="pick-btn cta-btn" href="/coin-flip">Coin Flip</a><a class="pick-btn cta-btn" href="/guess-the-number">Guess the Number Game</a><a class="pick-btn cta-btn" href="/">Random number picker</a></div></section>
+</main>
+<div id="site-footer"></div>
+<script src="/js/header.js"></script>
+<script src="/js/footer.js"></script>
+<script>
+(()=>{const $=i=>document.getElementById(i);
+function rand(n){const a=new Uint32Array(1),lim=4294967296-4294967296%n;do crypto.getRandomValues(a);while(a[0]>=lim);return 1+a[0]%n}
+for(let i=1;i<=6;i++)$('count').add(new Option(i,i));$('count').value=2;
+[4,6,8,10,12,20].forEach(s=>$('sides').add(new Option('D'+s,s)));$('sides').value=6;const h=[];
+$('go').onclick=()=>{const r=Array.from({length:+$('count').value},()=>rand(+$('sides').value)),t=r.reduce((a,b)=>a+b);
+$('out').innerHTML=r.map(v=>'<span class="die">'+v+'</span>').join('');$('msg').textContent='Total: '+t;h.unshift(t);$('log').textContent='Recent totals: '+h.slice(0,8).join(', ')};})();
+</script>
+</body>
+</html>

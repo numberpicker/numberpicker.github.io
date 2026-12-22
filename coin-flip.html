@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2HPBSQEKFC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-2HPBSQEKFC');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coin Flip Online: Heads or Tails Simulator</title>
+<meta name="description" content="Flip a virtual coin online. Instant heads or tails with a running tally and streak counter. Free, fair and mobile-friendly.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://numberpicker.github.io/coin-flip">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Coin Flip Online: Heads or Tails Simulator">
+<meta property="og:description" content="Flip a virtual coin online. Instant heads or tails with a running tally and streak counter. Free, fair and mobile-friendly.">
+<meta property="og:url" content="https://numberpicker.github.io/coin-flip">
+<meta property="og:image" content="https://numberpicker.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<style>.stage{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;min-height:130px;font:700 2.6rem var(--font-mono);color:var(--blue)}.die{display:grid;place-items:center;width:72px;height:72px;border:2px solid var(--line);border-radius:14px;background:var(--paper);font-size:1.8rem}.coin{width:120px;height:120px;border-radius:50%;font-size:3rem}.msg{text-align:center;min-height:1.6em;margin:10px 0}select{font:inherit;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:var(--paper);width:100%}.plain{background:none;border-width:0 0 1.5px;cursor:pointer}.pick-btn:disabled{opacity:.45}.why-visual img{width:100%;height:auto}[id]{scroll-margin-top:72px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Coin Flip", "url": "https://numberpicker.github.io/coin-flip", "description": "Flip a virtual coin online. Instant heads or tails with a running tally and streak counter. Free, fair and mobile-friendly.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://numberpicker.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Coin Flip", "item": "https://numberpicker.github.io/coin-flip"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is an online coin flip really 50/50?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Heads and tails are equally likely on every flip."}}, {"@type": "Question", "name": "Are real coins perfectly fair?", "acceptedAnswer": {"@type": "Answer", "text": "Nearly. A large 2023 study found hand-flipped coins land on their starting side about 51% of the time."}}, {"@type": "Question", "name": "Can I reset the tally?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Press Reset tally."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div id="site-header"></div>
+<main id="main-content">
+<section class="section hero" id="picker"><div class="container hero-grid">
+<div><h1>Coin Flip</h1><p class="hero-lede">Heads or tails? Flip once to settle a choice, or keep going and watch the tally and streaks build.</p></div>
+<div class="picker-card"><div class="picker-body"><div class="stage" aria-live="polite"><span class="die coin" id="out">?</span></div><p class="msg" id="msg">Ready to flip</p><button class="pick-btn" id="go">Flip coin</button><p class="msg" id="log">Heads 0, tails 0</p><button class="link-cta plain" id="reset">Reset tally</button><noscript>Turn on JavaScript to play.</noscript></div></div>
+</div></section>
+<section class="section " aria-labelledby="insight-heading"><div class="container"><h2 id="insight-heading">Streaks happen, but the coin has no memory</h2><div class="why-grid"><div><p>Five heads in a row has a 1 in 32 chance before you start flipping.</p><p>After four heads, the next flip is still 50/50. Expecting tails to be “due” is known as the gambler’s fallacy.</p></div><div class="why-visual"><img src="/img/coin-streaks.svg" width="560" height="360" loading="lazy" alt="Bar chart showing the chance of consecutive heads falling from 50 percent for one flip to 3.125 percent for five"></div></div></div></section>
+<section class="section features" aria-labelledby="how-heading"><div class="container"><h2 id="how-heading">How to play</h2><div class="steps-grid"><div class="step-card"><h3>Call it</h3><p>Decide who has heads and who has tails.</p></div><div class="step-card"><h3>Flip</h3><p>Press the button once.</p></div><div class="step-card"><h3>Settle it</h3><p>Accept the result, or agree on best of three before you begin.</p></div></div></div></section>
+<section class="section " aria-labelledby="features-heading"><div class="container"><h2 id="features-heading">What you get</h2><div class="features-grid"><div class="feature-card"><h3>Running tally</h3><p>Heads and tails are counted for you.</p></div><div class="feature-card"><h3>Streak counter</h3><p>See how long the current run is.</p></div><div class="feature-card"><h3>Even odds</h3><p>A digital flip gives each side exactly the same chance.</p></div></div></div></section>
+<section class="section features" aria-labelledby="use-cases-heading"><div class="container"><h2 id="use-cases-heading">When to use it</h2><div class="usecase-grid"><div class="usecase-card"><h3>Sports</h3><p>Choose who starts when nobody has a coin.</p></div><div class="usecase-card"><h3>Small decisions</h3><p>Break a tie between two dinner options.</p></div><div class="usecase-card"><h3>Probability lessons</h3><p>Flip 50 times and compare the split with 50%.</p></div></div></div></section>
+<section class="section " aria-labelledby="faq-heading"><div class="container"><h2 id="faq-heading">Frequently asked questions</h2><div class="faq-list"><details class="faq-item"><summary>Is an online coin flip really 50/50?</summary><p>Yes. Heads and tails are equally likely on every flip.</p></details><details class="faq-item"><summary>Are real coins perfectly fair?</summary><p>Nearly. A large 2023 study found hand-flipped coins land on their starting side about 51% of the time.</p></details><details class="faq-item"><summary>Can I reset the tally?</summary><p>Yes. Press Reset tally.</p></details></div></div></section>
+<section class="section final-cta"><div class="container cta-inner"><h2>Try another game</h2><a class="pick-btn cta-btn" href="/dice-roller">Online Dice Roller</a><a class="pick-btn cta-btn" href="/guess-the-number">Guess the Number Game</a><a class="pick-btn cta-btn" href="/">Random number picker</a></div></section>
+</main>
+<div id="site-footer"></div>
+<script src="/js/header.js"></script>
+<script src="/js/footer.js"></script>
+<script>
+(()=>{const $=i=>document.getElementById(i);
+function rand(n){const a=new Uint32Array(1),lim=4294967296-4294967296%n;do crypto.getRandomValues(a);while(a[0]>=lim);return 1+a[0]%n}
+let H=0,T=0,last='',run=0;
+$('go').onclick=()=>{const s=rand(2)==1?'Heads':'Tails';s=='Heads'?H++:T++;run=s==last?run+1:1;last=s;
+$('out').textContent=s[0];$('msg').textContent=s+(run>1?' ('+run+' in a row)':'');$('log').textContent='Heads '+H+', tails '+T};
+$('reset').onclick=()=>{H=T=run=0;last='';$('out').textContent='?';$('msg').textContent='Ready to flip';$('log').textContent='Heads 0, tails 0'};})();
+</script>
+</body>
+</html>
